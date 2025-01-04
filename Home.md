@@ -188,7 +188,7 @@ A simple class for displaying a slot in UMG.
 ![Img_01](https://github.com/user-attachments/assets/1837573c-c778-4dc9-93a4-cdb06057c5dc)
 
 ********************
-### Editor inventory
+# Editor inventory
 - Drag and drop item: LMB
 - Menu item: RMB
 - Rotate item: Drag + Left Shift
