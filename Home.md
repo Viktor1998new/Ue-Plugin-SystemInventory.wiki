@@ -152,18 +152,17 @@ The main variable (ItemAsset) for obtaining data, includes two virtual functions
 ![Img_01](https://github.com/user-attachments/assets/f67e615f-c608-45ee-9b85-283dfbf1369d)
 
 ********************
-
-### InventoryPanel class
+# InventoryPanel
 
 - The InventoryPanel class is a UI widget designed to display the player's inventory. It contains an array of inventory slots of type InventoryPanelSlot and a reference to an inventory component of type UInventoryComponent. The class has several properties and methods to control the display and interaction with inventory in the game.
 
 - Class InventoryPanel_Blueprint for creating a Custom panel
   - Functions
-    - AddChildToInventoryPanelItem: to add an item slot
-    - AddChildToInventoryPanel: to add an empty slot (for example a square)
+    - **AddChildToInventoryPanelItem**: to add an item slot
+    - **AddChildToInventoryPanel**: to add an empty slot (for example a square)
   - Virtual functions
-     - InitInventory: Fired when SetInventory is called (sets up a new inventory)
-     - OnChangeSlot: Triggered when any slot has changed a parameter, added a new one, deleted it, changed its position or another change (like setting new values) (Add, Remove, ChangeSlot, SetPosition)
+     - **InitInventory**: Fired when SetInventory is called (sets up a new inventory)
+     - **OnChangeSlot**: Triggered when any slot has changed a parameter, added a new one, deleted it, changed its position or another change (like setting new values) (Add, Remove, ChangeSlot, SetPosition)
 
 ![Img_01](https://github.com/user-attachments/assets/2288a408-5dab-467e-bfe5-445e0f94a445)
 
