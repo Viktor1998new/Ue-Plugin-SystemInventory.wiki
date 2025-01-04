@@ -165,7 +165,7 @@ The main variable (ItemAsset) for obtaining data, includes two virtual functions
      - InitInventory: Fired when SetInventory is called (sets up a new inventory)
      - OnChangeSlot: Triggered when any slot has changed a parameter, added a new one, deleted it, changed its position or another change (like setting new values) (Add, Remove, ChangeSlot, SetPosition)
 
-https://github.com/Viktor1998new/Ue-Plugin-SystemInventory/assets/62036206/7cb802af-c92b-44e4-be5e-9ed056e644e4
+![Img_01](https://github.com/user-attachments/assets/2288a408-5dab-467e-bfe5-445e0f94a445)
 
    - There are two base classes
       - InventoryGrid: for inventories in grid form
@@ -173,6 +173,20 @@ https://github.com/Viktor1998new/Ue-Plugin-SystemInventory/assets/62036206/7cb80
 
 <p align="center">
     <img src="https://github.com/Viktor1998new/Ue-Plugin-SystemInventory/assets/62036206/9ce96322-fb2b-4279-8f4b-f89c809223e4">
+
+********************
+
+# InventoryPanelSlot
+
+A simple class for displaying a slot in UMG.
+
+## Functions
+- **ChangeSlot**: Changes the data of the slot (not the index) by calling the event OnChangedSlot in the Content (Widget) from the interface (PanelInventorySlotInterface).
+- **SetIndexItem**: A modification of (ChangeSlot) that changes the index.
+- **SetZOrder**, **SetAnchors**, **SetMargin**: Standard functions for setting the positioning of the slot (within PanelInventory).
+
+![Img_01](https://github.com/user-attachments/assets/cbf2c6bf-5567-4d42-9b38-f6dd9698ab64)
+![Img_01](https://github.com/user-attachments/assets/1837573c-c778-4dc9-93a4-cdb06057c5dc)
 
 ********************
 ### Editor inventory
