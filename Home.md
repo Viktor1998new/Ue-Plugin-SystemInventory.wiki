@@ -118,6 +118,10 @@ In the function library, there are **6 functions** to facilitate working with sl
     - The parameter **(Change)**, if **true**, will search for a new free space if the position where the item is to be placed is occupied by another item. 
     - Returns **(false)** if there’s no room for the item or if the maximum number of items is reached.
 
+16. **SetIgnorePositionSlot**
+    - **Index** Index of the slot on which ignoring will be enabled
+    - **NewEnable** Аctivate ignore
+
 ![Img_01](https://github.com/user-attachments/assets/fa7a5339-edcf-4eed-b3fe-5f6e4896b29b)
 
 ********************
