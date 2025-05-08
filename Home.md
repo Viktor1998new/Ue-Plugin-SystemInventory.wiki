@@ -118,7 +118,7 @@ In the function library, there are **6 functions** to facilitate working with sl
     - The parameter **(Change)**, if **true**, will search for a new free space if the position where the item is to be placed is occupied by another item. 
     - Returns **(false)** if there’s no room for the item or if the maximum number of items is reached.
 
-![Img_01](https://github.com/user-attachments/assets/faabf177-3805-4354-9732-b7d74eaef8c3)
+![Img_01](https://github.com/user-attachments/assets/fa7a5339-edcf-4eed-b3fe-5f6e4896b29b)
 
 ********************
 # ItemAsset
@@ -133,17 +133,16 @@ This class is for static item data (for example, for weapons: Maximum ammunition
   
 *(You can add your own parameters.)*
 
-![Img_01](https://github.com/user-attachments/assets/e9e97900-0b41-417d-afda-fb2b9cafbffd)
+![Img_02](https://github.com/user-attachments/assets/9830cf6b-cb45-4e5b-a843-148023e31e23)
 
-![Img_01](https://github.com/user-attachments/assets/22170900-7614-4e1f-8936-8d62f0e70db4)
+![Img_03](https://github.com/user-attachments/assets/1fd22c06-33a0-4d10-a4b2-585d4110faa3)
 
-![Img_01](https://github.com/user-attachments/assets/fc6240e7-06de-4b49-9646-aa9d4e16dcec)
+![Img_04](https://github.com/user-attachments/assets/28b52e05-c4bf-4a62-a470-fad6891a9a7a)
 
 ********************
 # ItemActor
 
 The main variable (ItemAsset) for obtaining data, includes two virtual functions accessible from Blueprint.
-
 - **GetData**: An empty function that needs to be implemented to retrieve data (an example in the picture shows the fetching of a JSON string).
 - **InitData**: An event triggered by the function (SetData). (The example in the picture shows how to obtain a structure from 'Data(Json)' and then set the retrieved values).
 - **SetData**: Triggers the event (InitData).
